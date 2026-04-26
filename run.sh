@@ -1,0 +1,2 @@
+cobc -x SISTEM-GAJI-V3.cbl -o SISTEM-GAJI-V3
+./SISTEM-GAJI-V3
